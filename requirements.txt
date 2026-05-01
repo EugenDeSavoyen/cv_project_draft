@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+pillow
+torch
+torchvision
+scikit-learn
+jupyter
+nbformat

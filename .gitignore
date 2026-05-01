@@ -1,0 +1,16 @@
+.ipynb_checkpoints/
+.tmp/
+
+# Local dataset cache and downloaded archives.
+data/
+
+# Python/Jupyter local state.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS/editor clutter.
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+train_domain,clean_accuracy,average_shifted_accuracy,worst_test_domain,worst_accuracy,clean_tradeoff_vs_clean_model
+mixed_clean_blurL1_noiseL1_darkL1,0.694,0.5844444444444444,blur_L3,0.4083333333333333,-0.009000000000000008
+clean,0.703,0.3977037037037037,dark_L3,0.17833333333333334,0.0
+noise_L2,0.543,0.35677777777777775,dark_L3,0.11333333333333333,-0.15999999999999992
